@@ -1,0 +1,58 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+functions/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+out/
+.next/
+.nuxt/
+build/
+*.egg-info/
+
+# Environment variables & secrets
+.env
+.env.*
+.env.local
+.env.production
+.env.development
+*.local
+
+# Service account keys & credentials
+server/config/*.json
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Firebase
+.firebase/
+.firebaserc.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local dev data / API response cache
+response.json
+search_result_context.json
